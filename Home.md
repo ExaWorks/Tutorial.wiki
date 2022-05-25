@@ -1,8 +1,8 @@
 ### AWS Instances
 
-Log in using:  ssh developer@<ip-address>
+Log in using:  *ssh developer@<ip-address>*
 
-Password: <TBD>
+Password: *<TBD>*
 
 Instance List:
 
